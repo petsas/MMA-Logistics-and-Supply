@@ -1,0 +1,1621 @@
+drug_name,year,month,quantity_thousands,quantity_units
+Abemaciclib,2022,1,0.51,511.0
+Abemaciclib,2022,1,2.98,2985.0
+Abemaciclib,2022,3,2.23,2233.0
+Abemaciclib,2022,4,0.41,408.0
+Abemaciclib,2022,5,1.3,1301.0
+Abemaciclib,2022,5,0.9,903.0
+Abemaciclib,2022,6,4.28,4277.0
+Abemaciclib,2022,7,0.1,100.0
+Abemaciclib,2022,8,6.33,6325.0
+Abemaciclib,2022,9,1.33,1326.0
+Abemaciclib,2022,10,0.1,100.0
+Abemaciclib,2022,11,5.0,4996.0
+Abemaciclib,2022,12,2.19,2194.0
+Abemaciclib,2023,1,4.32,4325.0
+Abemaciclib,2023,2,2.74,2737.0
+Abemaciclib,2023,3,3.87,3869.0
+Abemaciclib,2023,4,6.03,6029.0
+Abemaciclib,2023,5,6.37,6368.0
+Abemaciclib,2023,6,6.82,6823.0
+Abemaciclib,2023,7,4.89,4890.0
+Abemaciclib,2023,8,5.19,5192.0
+Abemaciclib,2023,9,2.17,2172.0
+Abemaciclib,2023,10,5.59,5587.0
+Abemaciclib,2023,11,7.36,7356.0
+Abemaciclib,2023,12,5.68,5676.0
+Abemaciclib,2024,1,7.37,7372.0
+Abemaciclib,2024,2,8.24,8235.0
+Abemaciclib,2024,3,10.08,10082.0
+Abemaciclib,2024,4,7.74,7741.0
+Abemaciclib,2024,5,7.88,7881.0
+Abemaciclib,2024,6,11.24,11244.0
+Abemaciclib,2024,7,9.26,9259.0
+Abemaciclib,2024,8,7.8,7800.0
+Abemaciclib,2024,9,11.31,11310.0
+Abemaciclib,2024,10,12.19,12186.0
+Abemaciclib,2024,11,10.48,10481.0
+Acalabrutinib,2022,1,2.87,2873.0
+Acalabrutinib,2022,1,0.9,897.0
+Acalabrutinib,2022,3,0.27,265.0
+Acalabrutinib,2022,4,3.41,3407.0
+Acalabrutinib,2022,5,0.1,100.0
+Acalabrutinib,2022,5,0.1,100.0
+Acalabrutinib,2022,6,0.1,100.0
+Acalabrutinib,2022,7,4.45,4452.0
+Acalabrutinib,2022,8,0.1,100.0
+Acalabrutinib,2022,9,1.57,1569.0
+Acalabrutinib,2022,10,0.13,127.0
+Acalabrutinib,2022,11,3.72,3723.0
+Acalabrutinib,2022,12,1.68,1680.0
+Acalabrutinib,2023,1,4.35,4345.0
+Acalabrutinib,2023,2,2.8,2797.0
+Acalabrutinib,2023,3,2.43,2428.0
+Acalabrutinib,2023,4,2.34,2342.0
+Acalabrutinib,2023,5,2.37,2365.0
+Acalabrutinib,2023,6,3.14,3143.0
+Acalabrutinib,2023,7,1.55,1552.0
+Acalabrutinib,2023,8,0.1,100.0
+Acalabrutinib,2023,9,3.2,3197.0
+Acalabrutinib,2023,10,0.1,100.0
+Acalabrutinib,2023,11,2.29,2291.0
+Acalabrutinib,2023,12,2.38,2375.0
+Acalabrutinib,2024,1,2.4,2404.0
+Acalabrutinib,2024,2,3.45,3447.0
+Acalabrutinib,2024,3,5.83,5830.0
+Acalabrutinib,2024,4,4.45,4455.0
+Acalabrutinib,2024,5,1.47,1472.0
+Acalabrutinib,2024,6,7.62,7620.0
+Acalabrutinib,2024,7,2.81,2810.0
+Acalabrutinib,2024,8,4.75,4746.0
+Acalabrutinib,2024,9,4.21,4206.0
+Acalabrutinib,2024,10,4.04,4045.0
+Acalabrutinib,2024,11,6.56,6560.0
+Adalimumab,2022,1,1.69,1685.0
+Adalimumab,2022,1,2.94,2937.0
+Adalimumab,2022,3,2.27,2271.0
+Adalimumab,2022,4,0.1,100.0
+Adalimumab,2022,5,0.1,100.0
+Adalimumab,2022,5,0.1,100.0
+Adalimumab,2022,6,0.1,100.0
+Adalimumab,2022,7,0.93,927.0
+Adalimumab,2022,8,0.1,100.0
+Adalimumab,2022,9,5.5,5504.0
+Adalimumab,2022,10,3.08,3084.0
+Adalimumab,2022,11,2.08,2079.0
+Adalimumab,2022,12,0.62,620.0
+Adalimumab,2023,1,1.6,1601.0
+Adalimumab,2023,2,2.07,2068.0
+Adalimumab,2023,3,0.1,100.0
+Adalimumab,2023,4,0.74,737.0
+Adalimumab,2023,5,0.1,100.0
+Adalimumab,2023,6,0.55,551.0
+Adalimumab,2023,7,5.38,5380.0
+Adalimumab,2023,8,1.52,1525.0
+Adalimumab,2023,9,0.1,100.0
+Adalimumab,2023,10,0.1,100.0
+Adalimumab,2023,11,2.81,2813.0
+Adalimumab,2023,12,1.53,1528.0
+Adalimumab,2024,1,0.15,153.0
+Adalimumab,2024,2,1.68,1683.0
+Adalimumab,2024,3,0.1,100.0
+Adalimumab,2024,4,0.1,100.0
+Adalimumab,2024,5,0.1,100.0
+Adalimumab,2024,6,3.73,3734.0
+Adalimumab,2024,7,0.54,538.0
+Adalimumab,2024,8,0.66,661.0
+Adalimumab,2024,9,0.1,100.0
+Adalimumab,2024,10,1.25,1248.0
+Adalimumab,2024,11,1.15,1154.0
+Alectinib,2022,1,1.65,1648.0
+Alectinib,2022,1,3.86,3859.0
+Alectinib,2022,3,2.74,2741.0
+Alectinib,2022,4,0.1,100.0
+Alectinib,2022,5,4.39,4385.0
+Alectinib,2022,5,4.04,4042.0
+Alectinib,2022,6,2.66,2664.0
+Alectinib,2022,7,3.71,3706.0
+Alectinib,2022,8,0.29,290.0
+Alectinib,2022,9,2.15,2150.0
+Alectinib,2022,10,4.39,4387.0
+Alectinib,2022,11,1.71,1712.0
+Alectinib,2022,12,0.1,100.0
+Alectinib,2023,1,7.7,7700.0
+Alectinib,2023,2,5.11,5106.0
+Alectinib,2023,3,2.08,2083.0
+Alectinib,2023,4,3.1,3100.0
+Alectinib,2023,5,1.48,1479.0
+Alectinib,2023,6,4.55,4553.0
+Alectinib,2023,7,2.05,2053.0
+Alectinib,2023,8,6.76,6765.0
+Alectinib,2023,9,1.13,1130.0
+Alectinib,2023,10,4.86,4859.0
+Alectinib,2023,11,4.49,4486.0
+Alectinib,2023,12,0.1,100.0
+Alectinib,2024,1,0.8,796.0
+Alectinib,2024,2,5.19,5188.0
+Alectinib,2024,3,6.67,6665.0
+Alectinib,2024,4,5.21,5212.0
+Alectinib,2024,5,2.99,2991.0
+Alectinib,2024,6,4.94,4943.0
+Alectinib,2024,7,3.23,3233.0
+Alectinib,2024,8,2.17,2166.0
+Alectinib,2024,9,3.83,3833.0
+Alectinib,2024,10,4.01,4007.0
+Alectinib,2024,11,0.1,100.0
+Apalutamide,2022,1,4.56,4562.0
+Apalutamide,2022,1,1.48,1485.0
+Apalutamide,2022,3,1.14,1141.0
+Apalutamide,2022,4,3.24,3242.0
+Apalutamide,2022,5,2.01,2011.0
+Apalutamide,2022,5,0.1,100.0
+Apalutamide,2022,6,1.29,1291.0
+Apalutamide,2022,7,0.65,653.0
+Apalutamide,2022,8,4.49,4485.0
+Apalutamide,2022,9,1.41,1408.0
+Apalutamide,2022,10,3.47,3472.0
+Apalutamide,2022,11,1.63,1630.0
+Apalutamide,2022,12,3.77,3768.0
+Apalutamide,2023,1,2.85,2855.0
+Apalutamide,2023,2,3.5,3500.0
+Apalutamide,2023,3,3.71,3713.0
+Apalutamide,2023,4,2.76,2757.0
+Apalutamide,2023,5,3.54,3543.0
+Apalutamide,2023,6,5.39,5386.0
+Apalutamide,2023,7,0.16,163.0
+Apalutamide,2023,8,0.13,133.0
+Apalutamide,2023,9,3.62,3621.0
+Apalutamide,2023,10,3.82,3815.0
+Apalutamide,2023,11,5.73,5730.0
+Apalutamide,2023,12,3.11,3114.0
+Apalutamide,2024,1,6.11,6115.0
+Apalutamide,2024,2,3.7,3701.0
+Apalutamide,2024,3,3.6,3604.0
+Apalutamide,2024,4,7.54,7542.0
+Apalutamide,2024,5,5.82,5816.0
+Apalutamide,2024,6,7.16,7158.0
+Apalutamide,2024,7,6.35,6348.0
+Apalutamide,2024,8,7.88,7884.0
+Apalutamide,2024,9,7.66,7661.0
+Apalutamide,2024,10,11.85,11849.0
+Apalutamide,2024,11,10.33,10330.0
+Apremilast,2022,1,1.96,1962.0
+Apremilast,2022,1,0.99,987.0
+Apremilast,2022,3,1.37,1373.0
+Apremilast,2022,4,1.1,1097.0
+Apremilast,2022,5,0.1,100.0
+Apremilast,2022,5,1.19,1187.0
+Apremilast,2022,6,0.1,100.0
+Apremilast,2022,7,0.1,100.0
+Apremilast,2022,8,1.22,1217.0
+Apremilast,2022,9,1.96,1955.0
+Apremilast,2022,10,2.01,2014.0
+Apremilast,2022,11,0.49,494.0
+Apremilast,2022,12,3.18,3180.0
+Apremilast,2023,1,0.1,100.0
+Apremilast,2023,2,0.1,100.0
+Apremilast,2023,3,1.71,1713.0
+Apremilast,2023,4,0.1,100.0
+Apremilast,2023,5,1.49,1493.0
+Apremilast,2023,6,3.39,3389.0
+Apremilast,2023,7,4.62,4616.0
+Apremilast,2023,8,0.92,917.0
+Apremilast,2023,9,1.91,1912.0
+Apremilast,2023,10,4.53,4534.0
+Apremilast,2023,11,0.1,100.0
+Apremilast,2023,12,0.1,100.0
+Apremilast,2024,1,1.18,1180.0
+Apremilast,2024,2,2.97,2967.0
+Apremilast,2024,3,4.92,4916.0
+Apremilast,2024,4,1.51,1508.0
+Apremilast,2024,5,0.1,100.0
+Apremilast,2024,6,0.46,456.0
+Apremilast,2024,7,4.42,4417.0
+Apremilast,2024,8,0.1,100.0
+Apremilast,2024,9,1.68,1677.0
+Apremilast,2024,10,0.3,304.0
+Apremilast,2024,11,3.72,3723.0
+Atezolizumab,2022,1,2.53,2528.0
+Atezolizumab,2022,1,2.37,2372.0
+Atezolizumab,2022,3,0.1,100.0
+Atezolizumab,2022,4,1.56,1565.0
+Atezolizumab,2022,5,0.59,590.0
+Atezolizumab,2022,5,0.1,100.0
+Atezolizumab,2022,6,3.75,3748.0
+Atezolizumab,2022,7,1.76,1756.0
+Atezolizumab,2022,8,2.02,2021.0
+Atezolizumab,2022,9,2.09,2094.0
+Atezolizumab,2022,10,0.1,100.0
+Atezolizumab,2022,11,0.92,916.0
+Atezolizumab,2022,12,3.06,3058.0
+Atezolizumab,2023,1,0.39,390.0
+Atezolizumab,2023,2,0.74,739.0
+Atezolizumab,2023,3,0.56,565.0
+Atezolizumab,2023,4,0.1,100.0
+Atezolizumab,2023,5,3.1,3096.0
+Atezolizumab,2023,6,2.55,2550.0
+Atezolizumab,2023,7,0.1,100.0
+Atezolizumab,2023,8,4.21,4208.0
+Atezolizumab,2023,9,0.27,272.0
+Atezolizumab,2023,10,0.1,100.0
+Atezolizumab,2023,11,3.79,3794.0
+Atezolizumab,2023,12,3.04,3043.0
+Atezolizumab,2024,1,1.11,1109.0
+Atezolizumab,2024,2,0.1,100.0
+Atezolizumab,2024,3,3.39,3395.0
+Atezolizumab,2024,4,3.19,3193.0
+Atezolizumab,2024,5,0.1,100.0
+Atezolizumab,2024,6,0.1,100.0
+Atezolizumab,2024,7,3.06,3063.0
+Atezolizumab,2024,8,1.94,1944.0
+Atezolizumab,2024,9,0.1,100.0
+Atezolizumab,2024,10,4.41,4408.0
+Atezolizumab,2024,11,0.1,100.0
+Axicabtagene ciloleucel,2022,1,0.1,100.0
+Axicabtagene ciloleucel,2022,1,2.45,2450.0
+Axicabtagene ciloleucel,2022,3,2.07,2074.0
+Axicabtagene ciloleucel,2022,4,0.1,100.0
+Axicabtagene ciloleucel,2022,5,0.62,619.0
+Axicabtagene ciloleucel,2022,5,0.54,544.0
+Axicabtagene ciloleucel,2022,6,0.1,100.0
+Axicabtagene ciloleucel,2022,7,2.49,2492.0
+Axicabtagene ciloleucel,2022,8,3.76,3757.0
+Axicabtagene ciloleucel,2022,9,0.1,100.0
+Axicabtagene ciloleucel,2022,10,4.46,4461.0
+Axicabtagene ciloleucel,2022,11,1.04,1036.0
+Axicabtagene ciloleucel,2022,12,0.83,828.0
+Axicabtagene ciloleucel,2023,1,0.58,576.0
+Axicabtagene ciloleucel,2023,2,0.24,237.0
+Axicabtagene ciloleucel,2023,3,4.23,4227.0
+Axicabtagene ciloleucel,2023,4,2.37,2367.0
+Axicabtagene ciloleucel,2023,5,1.37,1375.0
+Axicabtagene ciloleucel,2023,6,1.42,1417.0
+Axicabtagene ciloleucel,2023,7,1.5,1499.0
+Axicabtagene ciloleucel,2023,8,4.28,4284.0
+Axicabtagene ciloleucel,2023,9,1.19,1191.0
+Axicabtagene ciloleucel,2023,10,1.51,1512.0
+Axicabtagene ciloleucel,2023,11,3.58,3583.0
+Axicabtagene ciloleucel,2023,12,3.08,3082.0
+Axicabtagene ciloleucel,2024,1,3.35,3353.0
+Axicabtagene ciloleucel,2024,2,5.86,5859.0
+Axicabtagene ciloleucel,2024,3,6.58,6585.0
+Axicabtagene ciloleucel,2024,4,3.2,3200.0
+Axicabtagene ciloleucel,2024,5,8.08,8084.0
+Axicabtagene ciloleucel,2024,6,5.72,5716.0
+Axicabtagene ciloleucel,2024,7,3.06,3062.0
+Axicabtagene ciloleucel,2024,8,2.8,2799.0
+Axicabtagene ciloleucel,2024,9,7.0,6999.0
+Axicabtagene ciloleucel,2024,10,6.12,6120.0
+Axicabtagene ciloleucel,2024,11,6.31,6306.0
+Brentuximab vedotin,2022,1,4.22,4220.0
+Brentuximab vedotin,2022,1,2.65,2651.0
+Brentuximab vedotin,2022,3,0.17,166.0
+Brentuximab vedotin,2022,4,1.61,1606.0
+Brentuximab vedotin,2022,5,2.04,2042.0
+Brentuximab vedotin,2022,5,0.1,100.0
+Brentuximab vedotin,2022,6,0.1,100.0
+Brentuximab vedotin,2022,7,1.21,1205.0
+Brentuximab vedotin,2022,8,0.65,651.0
+Brentuximab vedotin,2022,9,0.76,763.0
+Brentuximab vedotin,2022,10,0.78,783.0
+Brentuximab vedotin,2022,11,2.96,2961.0
+Brentuximab vedotin,2022,12,0.1,100.0
+Brentuximab vedotin,2023,1,0.1,100.0
+Brentuximab vedotin,2023,2,2.39,2392.0
+Brentuximab vedotin,2023,3,0.1,100.0
+Brentuximab vedotin,2023,4,3.9,3902.0
+Brentuximab vedotin,2023,5,0.76,763.0
+Brentuximab vedotin,2023,6,5.23,5228.0
+Brentuximab vedotin,2023,7,0.39,390.0
+Brentuximab vedotin,2023,8,1.67,1674.0
+Brentuximab vedotin,2023,9,1.85,1846.0
+Brentuximab vedotin,2023,10,0.53,533.0
+Brentuximab vedotin,2023,11,2.52,2525.0
+Brentuximab vedotin,2023,12,0.1,100.0
+Brentuximab vedotin,2024,1,1.29,1291.0
+Brentuximab vedotin,2024,2,1.57,1571.0
+Brentuximab vedotin,2024,3,0.8,799.0
+Brentuximab vedotin,2024,4,4.9,4896.0
+Brentuximab vedotin,2024,5,1.57,1567.0
+Brentuximab vedotin,2024,6,2.79,2794.0
+Brentuximab vedotin,2024,7,4.13,4134.0
+Brentuximab vedotin,2024,8,3.61,3606.0
+Brentuximab vedotin,2024,9,3.44,3442.0
+Brentuximab vedotin,2024,10,3.62,3621.0
+Brentuximab vedotin,2024,11,2.59,2586.0
+Cemiplimab,2022,1,1.91,1913.0
+Cemiplimab,2022,1,2.78,2782.0
+Cemiplimab,2022,3,3.42,3421.0
+Cemiplimab,2022,4,3.36,3362.0
+Cemiplimab,2022,5,1.88,1876.0
+Cemiplimab,2022,5,3.48,3478.0
+Cemiplimab,2022,6,2.11,2107.0
+Cemiplimab,2022,7,0.1,100.0
+Cemiplimab,2022,8,0.1,100.0
+Cemiplimab,2022,9,4.62,4623.0
+Cemiplimab,2022,10,4.28,4276.0
+Cemiplimab,2022,11,3.07,3071.0
+Cemiplimab,2022,12,4.0,3997.0
+Cemiplimab,2023,1,1.35,1349.0
+Cemiplimab,2023,2,0.16,157.0
+Cemiplimab,2023,3,1.56,1562.0
+Cemiplimab,2023,4,2.94,2940.0
+Cemiplimab,2023,5,3.68,3685.0
+Cemiplimab,2023,6,4.37,4366.0
+Cemiplimab,2023,7,7.18,7178.0
+Cemiplimab,2023,8,4.25,4247.0
+Cemiplimab,2023,9,2.1,2101.0
+Cemiplimab,2023,10,4.68,4683.0
+Cemiplimab,2023,11,2.78,2784.0
+Cemiplimab,2023,12,5.39,5385.0
+Cemiplimab,2024,1,5.37,5373.0
+Cemiplimab,2024,2,5.19,5190.0
+Cemiplimab,2024,3,9.78,9782.0
+Cemiplimab,2024,4,6.54,6541.0
+Cemiplimab,2024,5,5.0,5000.0
+Cemiplimab,2024,6,5.06,5064.0
+Cemiplimab,2024,7,7.73,7731.0
+Cemiplimab,2024,8,8.62,8619.0
+Cemiplimab,2024,9,8.6,8599.0
+Cemiplimab,2024,10,6.2,6203.0
+Cemiplimab,2024,11,9.13,9131.0
+Cladribina,2022,1,1.53,1533.0
+Cladribina,2022,1,1.29,1287.0
+Cladribina,2022,3,0.1,100.0
+Cladribina,2022,4,0.1,100.0
+Cladribina,2022,5,0.37,370.0
+Cladribina,2022,5,0.7,704.0
+Cladribina,2022,6,0.22,224.0
+Cladribina,2022,7,0.1,100.0
+Cladribina,2022,8,3.05,3052.0
+Cladribina,2022,9,1.38,1375.0
+Cladribina,2022,10,3.1,3099.0
+Cladribina,2022,11,5.51,5510.0
+Cladribina,2022,12,3.6,3605.0
+Cladribina,2023,1,0.1,100.0
+Cladribina,2023,2,2.5,2505.0
+Cladribina,2023,3,0.1,100.0
+Cladribina,2023,4,0.83,834.0
+Cladribina,2023,5,4.16,4160.0
+Cladribina,2023,6,2.58,2580.0
+Cladribina,2023,7,4.3,4300.0
+Cladribina,2023,8,2.45,2449.0
+Cladribina,2023,9,0.1,100.0
+Cladribina,2023,10,0.1,100.0
+Cladribina,2023,11,0.1,100.0
+Cladribina,2023,12,0.1,100.0
+Cladribina,2024,1,0.1,100.0
+Cladribina,2024,2,4.0,3997.0
+Cladribina,2024,3,0.1,100.0
+Cladribina,2024,4,0.1,100.0
+Cladribina,2024,5,3.43,3430.0
+Cladribina,2024,6,2.84,2838.0
+Cladribina,2024,7,3.17,3168.0
+Cladribina,2024,8,2.97,2975.0
+Cladribina,2024,9,2.05,2046.0
+Cladribina,2024,10,3.64,3641.0
+Cladribina,2024,11,2.55,2553.0
+Dabrafenib,2022,1,1.66,1661.0
+Dabrafenib,2022,1,0.1,100.0
+Dabrafenib,2022,3,0.1,100.0
+Dabrafenib,2022,4,0.1,100.0
+Dabrafenib,2022,5,3.11,3114.0
+Dabrafenib,2022,5,0.1,100.0
+Dabrafenib,2022,6,3.89,3894.0
+Dabrafenib,2022,7,0.1,100.0
+Dabrafenib,2022,8,1.57,1572.0
+Dabrafenib,2022,9,3.15,3153.0
+Dabrafenib,2022,10,2.74,2741.0
+Dabrafenib,2022,11,1.35,1353.0
+Dabrafenib,2022,12,2.19,2186.0
+Dabrafenib,2023,1,2.32,2321.0
+Dabrafenib,2023,2,0.1,100.0
+Dabrafenib,2023,3,1.76,1759.0
+Dabrafenib,2023,4,3.42,3421.0
+Dabrafenib,2023,5,6.86,6863.0
+Dabrafenib,2023,6,5.13,5132.0
+Dabrafenib,2023,7,4.05,4051.0
+Dabrafenib,2023,8,4.57,4574.0
+Dabrafenib,2023,9,1.76,1758.0
+Dabrafenib,2023,10,0.13,132.0
+Dabrafenib,2023,11,0.86,859.0
+Dabrafenib,2023,12,2.04,2036.0
+Dabrafenib,2024,1,4.88,4882.0
+Dabrafenib,2024,2,0.16,162.0
+Dabrafenib,2024,3,5.0,4996.0
+Dabrafenib,2024,4,5.13,5130.0
+Dabrafenib,2024,5,2.39,2386.0
+Dabrafenib,2024,6,0.1,100.0
+Dabrafenib,2024,7,2.01,2012.0
+Dabrafenib,2024,8,1.79,1790.0
+Dabrafenib,2024,9,2.18,2180.0
+Dabrafenib,2024,10,2.37,2367.0
+Dabrafenib,2024,11,4.81,4808.0
+Daratumumab,2022,1,7.73,7728.0
+Daratumumab,2022,1,10.35,10345.0
+Daratumumab,2022,3,5.05,5048.0
+Daratumumab,2022,4,11.95,11950.0
+Daratumumab,2022,5,10.83,10826.0
+Daratumumab,2022,5,7.36,7358.0
+Daratumumab,2022,6,7.02,7023.0
+Daratumumab,2022,7,11.65,11655.0
+Daratumumab,2022,8,10.98,10977.0
+Daratumumab,2022,9,10.0,9997.0
+Daratumumab,2022,10,9.99,9991.0
+Daratumumab,2022,11,8.6,8600.0
+Daratumumab,2022,12,10.16,10156.0
+Daratumumab,2023,1,9.25,9247.0
+Daratumumab,2023,2,10.34,10337.0
+Daratumumab,2023,3,8.21,8213.0
+Daratumumab,2023,4,6.31,6313.0
+Daratumumab,2023,5,10.86,10862.0
+Daratumumab,2023,6,9.91,9912.0
+Daratumumab,2023,7,10.03,10034.0
+Daratumumab,2023,8,8.64,8644.0
+Daratumumab,2023,9,14.41,14406.0
+Daratumumab,2023,10,13.89,13886.0
+Daratumumab,2023,11,13.23,13227.0
+Daratumumab,2023,12,12.8,12801.0
+Daratumumab,2024,1,12.83,12826.0
+Daratumumab,2024,2,11.91,11914.0
+Daratumumab,2024,3,7.19,7189.0
+Daratumumab,2024,4,6.85,6852.0
+Daratumumab,2024,5,7.29,7291.0
+Daratumumab,2024,6,10.88,10883.0
+Daratumumab,2024,7,14.72,14723.0
+Daratumumab,2024,8,9.4,9398.0
+Daratumumab,2024,9,11.34,11345.0
+Daratumumab,2024,10,10.84,10838.0
+Daratumumab,2024,11,11.06,11057.0
+Dimetilfumarato,2022,1,0.1,100.0
+Dimetilfumarato,2022,1,4.64,4643.0
+Dimetilfumarato,2022,3,2.69,2688.0
+Dimetilfumarato,2022,4,3.81,3810.0
+Dimetilfumarato,2022,5,3.32,3318.0
+Dimetilfumarato,2022,5,4.17,4167.0
+Dimetilfumarato,2022,6,3.85,3849.0
+Dimetilfumarato,2022,7,0.88,878.0
+Dimetilfumarato,2022,8,2.98,2981.0
+Dimetilfumarato,2022,9,0.1,100.0
+Dimetilfumarato,2022,10,2.12,2116.0
+Dimetilfumarato,2022,11,3.67,3674.0
+Dimetilfumarato,2022,12,0.69,692.0
+Dimetilfumarato,2023,1,1.72,1718.0
+Dimetilfumarato,2023,2,2.3,2300.0
+Dimetilfumarato,2023,3,2.44,2441.0
+Dimetilfumarato,2023,4,2.8,2800.0
+Dimetilfumarato,2023,5,3.81,3814.0
+Dimetilfumarato,2023,6,4.08,4083.0
+Dimetilfumarato,2023,7,1.85,1848.0
+Dimetilfumarato,2023,8,4.22,4220.0
+Dimetilfumarato,2023,9,3.91,3914.0
+Dimetilfumarato,2023,10,2.37,2374.0
+Dimetilfumarato,2023,11,1.4,1399.0
+Dimetilfumarato,2023,12,4.75,4751.0
+Dimetilfumarato,2024,1,1.21,1211.0
+Dimetilfumarato,2024,2,2.81,2806.0
+Dimetilfumarato,2024,3,2.91,2911.0
+Dimetilfumarato,2024,4,5.87,5868.0
+Dimetilfumarato,2024,5,0.94,943.0
+Dimetilfumarato,2024,6,5.91,5910.0
+Dimetilfumarato,2024,7,3.78,3783.0
+Dimetilfumarato,2024,8,4.69,4695.0
+Dimetilfumarato,2024,9,2.68,2680.0
+Dimetilfumarato,2024,10,3.14,3135.0
+Dimetilfumarato,2024,11,1.1,1103.0
+Durvalumab,2022,1,2.77,2768.0
+Durvalumab,2022,1,0.1,100.0
+Durvalumab,2022,3,0.77,771.0
+Durvalumab,2022,4,2.67,2667.0
+Durvalumab,2022,5,1.2,1201.0
+Durvalumab,2022,5,3.48,3484.0
+Durvalumab,2022,6,0.39,386.0
+Durvalumab,2022,7,0.93,928.0
+Durvalumab,2022,8,0.1,100.0
+Durvalumab,2022,9,2.08,2083.0
+Durvalumab,2022,10,1.99,1992.0
+Durvalumab,2022,11,2.07,2073.0
+Durvalumab,2022,12,0.19,191.0
+Durvalumab,2023,1,0.65,654.0
+Durvalumab,2023,2,2.69,2692.0
+Durvalumab,2023,3,5.16,5155.0
+Durvalumab,2023,4,3.6,3600.0
+Durvalumab,2023,5,1.94,1939.0
+Durvalumab,2023,6,0.37,371.0
+Durvalumab,2023,7,6.79,6791.0
+Durvalumab,2023,8,1.42,1419.0
+Durvalumab,2023,9,9.61,9606.0
+Durvalumab,2023,10,3.08,3085.0
+Durvalumab,2023,11,3.79,3792.0
+Durvalumab,2023,12,10.83,10830.0
+Durvalumab,2024,1,5.13,5134.0
+Durvalumab,2024,2,4.58,4581.0
+Durvalumab,2024,3,2.86,2863.0
+Durvalumab,2024,4,2.17,2172.0
+Durvalumab,2024,5,3.79,3789.0
+Durvalumab,2024,6,5.53,5533.0
+Durvalumab,2024,7,2.37,2372.0
+Durvalumab,2024,8,6.09,6090.0
+Durvalumab,2024,9,8.84,8842.0
+Durvalumab,2024,10,11.25,11251.0
+Durvalumab,2024,11,8.57,8570.0
+Eculizumab,2022,1,0.1,100.0
+Eculizumab,2022,1,1.21,1208.0
+Eculizumab,2022,3,4.97,4974.0
+Eculizumab,2022,4,0.1,100.0
+Eculizumab,2022,5,3.43,3428.0
+Eculizumab,2022,5,1.68,1681.0
+Eculizumab,2022,6,0.46,463.0
+Eculizumab,2022,7,4.87,4875.0
+Eculizumab,2022,8,5.89,5893.0
+Eculizumab,2022,9,1.85,1853.0
+Eculizumab,2022,10,3.71,3711.0
+Eculizumab,2022,11,2.82,2815.0
+Eculizumab,2022,12,0.1,100.0
+Eculizumab,2023,1,2.26,2256.0
+Eculizumab,2023,2,3.12,3120.0
+Eculizumab,2023,3,1.49,1485.0
+Eculizumab,2023,4,4.36,4364.0
+Eculizumab,2023,5,2.78,2778.0
+Eculizumab,2023,6,2.01,2013.0
+Eculizumab,2023,7,4.32,4319.0
+Eculizumab,2023,8,2.78,2780.0
+Eculizumab,2023,9,4.27,4266.0
+Eculizumab,2023,10,4.4,4395.0
+Eculizumab,2023,11,1.45,1447.0
+Eculizumab,2023,12,2.27,2273.0
+Eculizumab,2024,1,2.46,2461.0
+Eculizumab,2024,2,4.14,4137.0
+Eculizumab,2024,3,3.25,3245.0
+Eculizumab,2024,4,5.99,5990.0
+Eculizumab,2024,5,3.4,3398.0
+Eculizumab,2024,6,5.83,5833.0
+Eculizumab,2024,7,8.58,8577.0
+Eculizumab,2024,8,3.36,3356.0
+Eculizumab,2024,9,3.89,3893.0
+Eculizumab,2024,10,6.53,6529.0
+Eculizumab,2024,11,11.46,11463.0
+Enzalutamide,2022,1,2.24,2240.0
+Enzalutamide,2022,1,3.06,3064.0
+Enzalutamide,2022,3,3.83,3833.0
+Enzalutamide,2022,4,3.27,3267.0
+Enzalutamide,2022,5,1.87,1868.0
+Enzalutamide,2022,5,3.91,3907.0
+Enzalutamide,2022,6,3.35,3350.0
+Enzalutamide,2022,7,1.25,1248.0
+Enzalutamide,2022,8,4.28,4278.0
+Enzalutamide,2022,9,0.88,881.0
+Enzalutamide,2022,10,6.92,6925.0
+Enzalutamide,2022,11,3.54,3542.0
+Enzalutamide,2022,12,5.29,5294.0
+Enzalutamide,2023,1,0.1,100.0
+Enzalutamide,2023,2,5.38,5385.0
+Enzalutamide,2023,3,2.4,2398.0
+Enzalutamide,2023,4,3.72,3720.0
+Enzalutamide,2023,5,9.42,9420.0
+Enzalutamide,2023,6,1.66,1660.0
+Enzalutamide,2023,7,7.43,7434.0
+Enzalutamide,2023,8,6.65,6650.0
+Enzalutamide,2023,9,2.53,2532.0
+Enzalutamide,2023,10,2.24,2239.0
+Enzalutamide,2023,11,4.07,4074.0
+Enzalutamide,2023,12,8.39,8388.0
+Enzalutamide,2024,1,5.38,5381.0
+Enzalutamide,2024,2,5.76,5758.0
+Enzalutamide,2024,3,3.33,3331.0
+Enzalutamide,2024,4,4.3,4301.0
+Enzalutamide,2024,5,5.99,5993.0
+Enzalutamide,2024,6,5.79,5791.0
+Enzalutamide,2024,7,8.52,8518.0
+Enzalutamide,2024,8,5.98,5985.0
+Enzalutamide,2024,9,5.63,5634.0
+Enzalutamide,2024,10,4.48,4479.0
+Enzalutamide,2024,11,6.43,6433.0
+Fingolimod,2022,1,2.74,2743.0
+Fingolimod,2022,1,1.11,1111.0
+Fingolimod,2022,3,2.23,2229.0
+Fingolimod,2022,4,1.72,1720.0
+Fingolimod,2022,5,0.31,308.0
+Fingolimod,2022,5,0.66,660.0
+Fingolimod,2022,6,1.67,1674.0
+Fingolimod,2022,7,0.21,207.0
+Fingolimod,2022,8,0.1,100.0
+Fingolimod,2022,9,5.05,5054.0
+Fingolimod,2022,10,0.1,100.0
+Fingolimod,2022,11,3.54,3542.0
+Fingolimod,2022,12,0.96,958.0
+Fingolimod,2023,1,0.1,100.0
+Fingolimod,2023,2,3.18,3177.0
+Fingolimod,2023,3,0.68,676.0
+Fingolimod,2023,4,1.36,1360.0
+Fingolimod,2023,5,0.1,100.0
+Fingolimod,2023,6,0.1,100.0
+Fingolimod,2023,7,0.1,100.0
+Fingolimod,2023,8,1.09,1087.0
+Fingolimod,2023,9,2.03,2029.0
+Fingolimod,2023,10,3.98,3978.0
+Fingolimod,2023,11,0.7,701.0
+Fingolimod,2023,12,2.72,2721.0
+Fingolimod,2024,1,0.1,100.0
+Fingolimod,2024,2,0.7,696.0
+Fingolimod,2024,3,4.53,4525.0
+Fingolimod,2024,4,0.67,674.0
+Fingolimod,2024,5,2.47,2474.0
+Fingolimod,2024,6,0.1,100.0
+Fingolimod,2024,7,0.1,100.0
+Fingolimod,2024,8,0.21,210.0
+Fingolimod,2024,9,0.33,335.0
+Fingolimod,2024,10,2.16,2159.0
+Fingolimod,2024,11,0.1,105.0
+Guselkumab,2022,1,0.61,614.0
+Guselkumab,2022,1,1.65,1651.0
+Guselkumab,2022,3,2.51,2505.0
+Guselkumab,2022,4,3.66,3658.0
+Guselkumab,2022,5,1.14,1137.0
+Guselkumab,2022,5,5.51,5507.0
+Guselkumab,2022,6,0.1,100.0
+Guselkumab,2022,7,1.72,1723.0
+Guselkumab,2022,8,5.49,5488.0
+Guselkumab,2022,9,2.58,2577.0
+Guselkumab,2022,10,0.1,100.0
+Guselkumab,2022,11,1.28,1278.0
+Guselkumab,2022,12,7.01,7008.0
+Guselkumab,2023,1,2.75,2748.0
+Guselkumab,2023,2,1.6,1598.0
+Guselkumab,2023,3,0.19,190.0
+Guselkumab,2023,4,2.43,2431.0
+Guselkumab,2023,5,2.71,2710.0
+Guselkumab,2023,6,2.43,2434.0
+Guselkumab,2023,7,2.32,2319.0
+Guselkumab,2023,8,4.53,4531.0
+Guselkumab,2023,9,4.64,4644.0
+Guselkumab,2023,10,0.1,100.0
+Guselkumab,2023,11,2.64,2637.0
+Guselkumab,2023,12,2.18,2181.0
+Guselkumab,2024,1,3.48,3478.0
+Guselkumab,2024,2,1.62,1621.0
+Guselkumab,2024,3,3.68,3677.0
+Guselkumab,2024,4,4.7,4701.0
+Guselkumab,2024,5,5.0,4996.0
+Guselkumab,2024,6,3.61,3613.0
+Guselkumab,2024,7,3.49,3486.0
+Guselkumab,2024,8,4.23,4230.0
+Guselkumab,2024,9,6.66,6665.0
+Guselkumab,2024,10,5.47,5473.0
+Guselkumab,2024,11,7.25,7250.0
+Ibrutinib,2022,1,2.79,2788.0
+Ibrutinib,2022,1,5.48,5476.0
+Ibrutinib,2022,3,1.07,1067.0
+Ibrutinib,2022,4,1.61,1611.0
+Ibrutinib,2022,5,6.25,6253.0
+Ibrutinib,2022,5,5.79,5791.0
+Ibrutinib,2022,6,3.37,3367.0
+Ibrutinib,2022,7,1.54,1539.0
+Ibrutinib,2022,8,2.62,2624.0
+Ibrutinib,2022,9,3.26,3258.0
+Ibrutinib,2022,10,1.38,1382.0
+Ibrutinib,2022,11,1.97,1973.0
+Ibrutinib,2022,12,7.56,7562.0
+Ibrutinib,2023,1,3.94,3942.0
+Ibrutinib,2023,2,3.39,3390.0
+Ibrutinib,2023,3,6.0,6000.0
+Ibrutinib,2023,4,6.89,6889.0
+Ibrutinib,2023,5,6.01,6009.0
+Ibrutinib,2023,6,3.59,3589.0
+Ibrutinib,2023,7,1.65,1647.0
+Ibrutinib,2023,8,5.42,5416.0
+Ibrutinib,2023,9,6.29,6292.0
+Ibrutinib,2023,10,4.26,4263.0
+Ibrutinib,2023,11,2.93,2931.0
+Ibrutinib,2023,12,2.71,2710.0
+Ibrutinib,2024,1,2.08,2085.0
+Ibrutinib,2024,2,1.03,1032.0
+Ibrutinib,2024,3,1.3,1295.0
+Ibrutinib,2024,4,6.61,6611.0
+Ibrutinib,2024,5,5.16,5160.0
+Ibrutinib,2024,6,4.26,4262.0
+Ibrutinib,2024,7,2.66,2662.0
+Ibrutinib,2024,8,8.59,8595.0
+Ibrutinib,2024,9,4.71,4713.0
+Ibrutinib,2024,10,3.64,3636.0
+Ibrutinib,2024,11,4.16,4160.0
+Ixekizumab,2022,1,0.1,100.0
+Ixekizumab,2022,1,5.83,5830.0
+Ixekizumab,2022,3,1.82,1819.0
+Ixekizumab,2022,4,1.31,1309.0
+Ixekizumab,2022,5,1.25,1248.0
+Ixekizumab,2022,5,2.07,2074.0
+Ixekizumab,2022,6,2.22,2222.0
+Ixekizumab,2022,7,0.13,134.0
+Ixekizumab,2022,8,3.02,3024.0
+Ixekizumab,2022,9,1.4,1397.0
+Ixekizumab,2022,10,3.15,3149.0
+Ixekizumab,2022,11,0.1,100.0
+Ixekizumab,2022,12,2.16,2161.0
+Ixekizumab,2023,1,1.3,1304.0
+Ixekizumab,2023,2,1.21,1213.0
+Ixekizumab,2023,3,1.2,1199.0
+Ixekizumab,2023,4,0.63,632.0
+Ixekizumab,2023,5,5.43,5426.0
+Ixekizumab,2023,6,0.1,100.0
+Ixekizumab,2023,7,3.35,3345.0
+Ixekizumab,2023,8,2.1,2101.0
+Ixekizumab,2023,9,3.79,3794.0
+Ixekizumab,2023,10,0.1,100.0
+Ixekizumab,2023,11,1.94,1942.0
+Ixekizumab,2023,12,3.45,3445.0
+Ixekizumab,2024,1,3.37,3368.0
+Ixekizumab,2024,2,5.77,5772.0
+Ixekizumab,2024,3,3.45,3454.0
+Ixekizumab,2024,4,2.71,2706.0
+Ixekizumab,2024,5,3.2,3200.0
+Ixekizumab,2024,6,2.54,2536.0
+Ixekizumab,2024,7,2.42,2421.0
+Ixekizumab,2024,8,2.75,2752.0
+Ixekizumab,2024,9,0.52,519.0
+Ixekizumab,2024,10,2.81,2812.0
+Ixekizumab,2024,11,1.76,1758.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,1,136.84,136845.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,1,148.62,148624.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,3,131.94,131945.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,4,147.14,147142.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,5,139.92,139921.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,5,135.84,135836.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,6,151.2,151202.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,7,144.68,144681.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,8,144.86,144856.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,9,145.36,145364.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,10,165.47,165472.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,11,165.75,165749.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2022,12,184.46,184462.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,1,182.36,182359.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,2,166.88,166878.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,3,181.82,181820.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,4,153.68,153676.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,5,161.18,161179.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,6,179.09,179088.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,7,178.99,178991.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,8,173.84,173840.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,9,190.91,190905.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,10,183.49,183490.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,11,230.76,230757.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2023,12,199.07,199073.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,1,205.34,205339.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,2,224.6,224598.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,3,222.84,222843.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,4,207.76,207758.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,5,220.84,220842.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,6,224.14,224136.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,7,220.27,220271.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,8,242.0,242004.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,9,246.53,246526.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,10,229.54,229540.0
+L ‐ Farmaci antineoplastici e immunomodulatori,2024,11,259.96,259960.0
+Leuprorelina,2022,1,0.1,100.0
+Leuprorelina,2022,1,0.1,100.0
+Leuprorelina,2022,3,0.1,100.0
+Leuprorelina,2022,4,0.5,502.0
+Leuprorelina,2022,5,0.1,100.0
+Leuprorelina,2022,5,0.1,100.0
+Leuprorelina,2022,6,1.13,1127.0
+Leuprorelina,2022,7,1.32,1324.0
+Leuprorelina,2022,8,0.1,100.0
+Leuprorelina,2022,9,1.7,1701.0
+Leuprorelina,2022,10,0.1,100.0
+Leuprorelina,2022,11,0.58,584.0
+Leuprorelina,2022,12,0.34,338.0
+Leuprorelina,2023,1,1.66,1665.0
+Leuprorelina,2023,2,0.93,933.0
+Leuprorelina,2023,3,1.34,1342.0
+Leuprorelina,2023,4,0.1,100.0
+Leuprorelina,2023,5,1.18,1182.0
+Leuprorelina,2023,6,0.1,100.0
+Leuprorelina,2023,7,0.72,720.0
+Leuprorelina,2023,8,0.1,100.0
+Leuprorelina,2023,9,0.1,100.0
+Leuprorelina,2023,10,0.1,100.0
+Leuprorelina,2023,11,0.32,318.0
+Leuprorelina,2023,12,1.23,1234.0
+Leuprorelina,2024,1,3.46,3459.0
+Leuprorelina,2024,2,0.1,100.0
+Leuprorelina,2024,3,0.1,100.0
+Leuprorelina,2024,4,1.11,1109.0
+Leuprorelina,2024,5,0.47,469.0
+Leuprorelina,2024,6,0.1,100.0
+Leuprorelina,2024,7,0.1,100.0
+Leuprorelina,2024,8,0.75,752.0
+Leuprorelina,2024,9,0.83,834.0
+Leuprorelina,2024,10,0.1,100.0
+Leuprorelina,2024,11,3.29,3287.0
+Natalizumab,2022,1,0.1,100.0
+Natalizumab,2022,1,3.8,3804.0
+Natalizumab,2022,3,0.1,100.0
+Natalizumab,2022,4,0.1,100.0
+Natalizumab,2022,5,0.1,100.0
+Natalizumab,2022,5,3.3,3297.0
+Natalizumab,2022,6,5.65,5654.0
+Natalizumab,2022,7,2.47,2466.0
+Natalizumab,2022,8,1.67,1675.0
+Natalizumab,2022,9,0.94,938.0
+Natalizumab,2022,10,0.1,100.0
+Natalizumab,2022,11,1.07,1070.0
+Natalizumab,2022,12,5.52,5517.0
+Natalizumab,2023,1,0.1,100.0
+Natalizumab,2023,2,1.14,1141.0
+Natalizumab,2023,3,0.57,565.0
+Natalizumab,2023,4,3.05,3046.0
+Natalizumab,2023,5,0.45,447.0
+Natalizumab,2023,6,3.98,3979.0
+Natalizumab,2023,7,1.91,1907.0
+Natalizumab,2023,8,1.51,1513.0
+Natalizumab,2023,9,1.02,1015.0
+Natalizumab,2023,10,1.78,1785.0
+Natalizumab,2023,11,0.1,100.0
+Natalizumab,2023,12,0.2,197.0
+Natalizumab,2024,1,0.1,100.0
+Natalizumab,2024,2,2.75,2755.0
+Natalizumab,2024,3,3.39,3392.0
+Natalizumab,2024,4,1.13,1127.0
+Natalizumab,2024,5,0.1,100.0
+Natalizumab,2024,6,0.1,100.0
+Natalizumab,2024,7,2.79,2794.0
+Natalizumab,2024,8,1.9,1904.0
+Natalizumab,2024,9,0.38,383.0
+Natalizumab,2024,10,0.1,100.0
+Natalizumab,2024,11,0.56,555.0
+Nintedanib,2022,1,5.46,5460.0
+Nintedanib,2022,1,3.94,3937.0
+Nintedanib,2022,3,6.17,6167.0
+Nintedanib,2022,4,2.46,2455.0
+Nintedanib,2022,5,3.06,3056.0
+Nintedanib,2022,5,0.1,100.0
+Nintedanib,2022,6,3.14,3136.0
+Nintedanib,2022,7,0.98,976.0
+Nintedanib,2022,8,1.95,1953.0
+Nintedanib,2022,9,1.96,1955.0
+Nintedanib,2022,10,0.86,862.0
+Nintedanib,2022,11,4.56,4563.0
+Nintedanib,2022,12,1.73,1726.0
+Nintedanib,2023,1,3.35,3351.0
+Nintedanib,2023,2,0.57,573.0
+Nintedanib,2023,3,1.82,1818.0
+Nintedanib,2023,4,3.86,3858.0
+Nintedanib,2023,5,4.46,4460.0
+Nintedanib,2023,6,0.1,100.0
+Nintedanib,2023,7,3.33,3326.0
+Nintedanib,2023,8,3.49,3491.0
+Nintedanib,2023,9,6.71,6706.0
+Nintedanib,2023,10,5.61,5605.0
+Nintedanib,2023,11,2.28,2275.0
+Nintedanib,2023,12,5.78,5779.0
+Nintedanib,2024,1,1.3,1301.0
+Nintedanib,2024,2,4.46,4462.0
+Nintedanib,2024,3,3.71,3708.0
+Nintedanib,2024,4,1.18,1183.0
+Nintedanib,2024,5,4.75,4748.0
+Nintedanib,2024,6,6.71,6710.0
+Nintedanib,2024,7,0.1,100.0
+Nintedanib,2024,8,1.61,1612.0
+Nintedanib,2024,9,3.28,3280.0
+Nintedanib,2024,10,3.82,3818.0
+Nintedanib,2024,11,1.25,1254.0
+Nivolumab,2022,1,1.88,1884.0
+Nivolumab,2022,1,6.32,6316.0
+Nivolumab,2022,3,5.69,5694.0
+Nivolumab,2022,4,4.55,4552.0
+Nivolumab,2022,5,6.11,6109.0
+Nivolumab,2022,5,5.51,5508.0
+Nivolumab,2022,6,3.44,3444.0
+Nivolumab,2022,7,6.26,6263.0
+Nivolumab,2022,8,5.23,5234.0
+Nivolumab,2022,9,5.35,5347.0
+Nivolumab,2022,10,6.73,6726.0
+Nivolumab,2022,11,5.65,5647.0
+Nivolumab,2022,12,3.89,3889.0
+Nivolumab,2023,1,1.56,1556.0
+Nivolumab,2023,2,6.92,6921.0
+Nivolumab,2023,3,2.57,2566.0
+Nivolumab,2023,4,6.93,6933.0
+Nivolumab,2023,5,2.45,2451.0
+Nivolumab,2023,6,7.69,7686.0
+Nivolumab,2023,7,2.26,2263.0
+Nivolumab,2023,8,2.3,2304.0
+Nivolumab,2023,9,2.12,2125.0
+Nivolumab,2023,10,4.98,4977.0
+Nivolumab,2023,11,4.62,4623.0
+Nivolumab,2023,12,5.63,5626.0
+Nivolumab,2024,1,5.39,5394.0
+Nivolumab,2024,2,5.29,5292.0
+Nivolumab,2024,3,4.33,4329.0
+Nivolumab,2024,4,5.37,5371.0
+Nivolumab,2024,5,5.94,5945.0
+Nivolumab,2024,6,6.02,6021.0
+Nivolumab,2024,7,6.35,6355.0
+Nivolumab,2024,8,8.32,8317.0
+Nivolumab,2024,9,4.05,4049.0
+Nivolumab,2024,10,6.47,6465.0
+Nivolumab,2024,11,2.21,2214.0
+Ocrelizumab,2022,1,5.06,5058.0
+Ocrelizumab,2022,1,4.45,4449.0
+Ocrelizumab,2022,3,2.38,2380.0
+Ocrelizumab,2022,4,2.97,2965.0
+Ocrelizumab,2022,5,6.78,6783.0
+Ocrelizumab,2022,5,3.99,3994.0
+Ocrelizumab,2022,6,5.08,5075.0
+Ocrelizumab,2022,7,8.02,8015.0
+Ocrelizumab,2022,8,4.04,4043.0
+Ocrelizumab,2022,9,8.08,8083.0
+Ocrelizumab,2022,10,4.52,4518.0
+Ocrelizumab,2022,11,8.86,8865.0
+Ocrelizumab,2022,12,3.65,3654.0
+Ocrelizumab,2023,1,5.03,5029.0
+Ocrelizumab,2023,2,4.17,4167.0
+Ocrelizumab,2023,3,5.45,5454.0
+Ocrelizumab,2023,4,4.35,4350.0
+Ocrelizumab,2023,5,3.78,3781.0
+Ocrelizumab,2023,6,4.05,4052.0
+Ocrelizumab,2023,7,4.49,4493.0
+Ocrelizumab,2023,8,3.38,3375.0
+Ocrelizumab,2023,9,6.07,6070.0
+Ocrelizumab,2023,10,2.94,2939.0
+Ocrelizumab,2023,11,7.75,7748.0
+Ocrelizumab,2023,12,7.74,7740.0
+Ocrelizumab,2024,1,6.58,6578.0
+Ocrelizumab,2024,2,4.85,4849.0
+Ocrelizumab,2024,3,6.36,6360.0
+Ocrelizumab,2024,4,7.32,7316.0
+Ocrelizumab,2024,5,5.47,5474.0
+Ocrelizumab,2024,6,7.74,7743.0
+Ocrelizumab,2024,7,8.33,8329.0
+Ocrelizumab,2024,8,6.11,6110.0
+Ocrelizumab,2024,9,6.62,6621.0
+Ocrelizumab,2024,10,9.41,9413.0
+Ocrelizumab,2024,11,7.5,7498.0
+Olaparib,2022,1,0.1,100.0
+Olaparib,2022,1,3.19,3191.0
+Olaparib,2022,3,0.44,439.0
+Olaparib,2022,4,0.1,100.0
+Olaparib,2022,5,2.88,2877.0
+Olaparib,2022,5,2.46,2462.0
+Olaparib,2022,6,0.94,937.0
+Olaparib,2022,7,1.23,1226.0
+Olaparib,2022,8,1.63,1630.0
+Olaparib,2022,9,4.08,4076.0
+Olaparib,2022,10,0.1,100.0
+Olaparib,2022,11,3.18,3179.0
+Olaparib,2022,12,4.54,4535.0
+Olaparib,2023,1,1.27,1272.0
+Olaparib,2023,2,1.55,1550.0
+Olaparib,2023,3,1.34,1341.0
+Olaparib,2023,4,0.97,967.0
+Olaparib,2023,5,1.62,1619.0
+Olaparib,2023,6,1.86,1863.0
+Olaparib,2023,7,4.18,4177.0
+Olaparib,2023,8,3.56,3563.0
+Olaparib,2023,9,2.62,2625.0
+Olaparib,2023,10,0.81,808.0
+Olaparib,2023,11,2.04,2038.0
+Olaparib,2023,12,3.32,3322.0
+Olaparib,2024,1,1.56,1555.0
+Olaparib,2024,2,0.1,100.0
+Olaparib,2024,3,3.15,3153.0
+Olaparib,2024,4,5.08,5079.0
+Olaparib,2024,5,6.82,6818.0
+Olaparib,2024,6,1.89,1887.0
+Olaparib,2024,7,4.08,4082.0
+Olaparib,2024,8,2.66,2659.0
+Olaparib,2024,9,5.35,5349.0
+Olaparib,2024,10,1.35,1345.0
+Olaparib,2024,11,3.36,3359.0
+Osimertinib,2022,1,5.82,5823.0
+Osimertinib,2022,1,4.58,4579.0
+Osimertinib,2022,3,2.21,2208.0
+Osimertinib,2022,4,6.2,6200.0
+Osimertinib,2022,5,4.3,4300.0
+Osimertinib,2022,5,5.29,5293.0
+Osimertinib,2022,6,6.37,6375.0
+Osimertinib,2022,7,0.88,879.0
+Osimertinib,2022,8,1.76,1763.0
+Osimertinib,2022,9,2.86,2864.0
+Osimertinib,2022,10,2.96,2959.0
+Osimertinib,2022,11,7.29,7290.0
+Osimertinib,2022,12,5.57,5569.0
+Osimertinib,2023,1,1.95,1955.0
+Osimertinib,2023,2,7.32,7322.0
+Osimertinib,2023,3,4.16,4162.0
+Osimertinib,2023,4,4.94,4945.0
+Osimertinib,2023,5,6.63,6628.0
+Osimertinib,2023,6,5.2,5201.0
+Osimertinib,2023,7,3.16,3165.0
+Osimertinib,2023,8,6.82,6818.0
+Osimertinib,2023,9,3.6,3597.0
+Osimertinib,2023,10,5.17,5165.0
+Osimertinib,2023,11,4.48,4480.0
+Osimertinib,2023,12,4.26,4263.0
+Osimertinib,2024,1,5.58,5577.0
+Osimertinib,2024,2,8.11,8106.0
+Osimertinib,2024,3,6.95,6948.0
+Osimertinib,2024,4,4.12,4120.0
+Osimertinib,2024,5,9.03,9027.0
+Osimertinib,2024,6,2.64,2645.0
+Osimertinib,2024,7,4.56,4564.0
+Osimertinib,2024,8,2.52,2519.0
+Osimertinib,2024,9,3.38,3376.0
+Osimertinib,2024,10,5.25,5254.0
+Osimertinib,2024,11,7.38,7384.0
+Palbociclib,2022,1,2.9,2905.0
+Palbociclib,2022,1,0.1,100.0
+Palbociclib,2022,3,0.2,199.0
+Palbociclib,2022,4,0.95,950.0
+Palbociclib,2022,5,4.77,4774.0
+Palbociclib,2022,5,1.29,1292.0
+Palbociclib,2022,6,1.01,1011.0
+Palbociclib,2022,7,2.28,2282.0
+Palbociclib,2022,8,0.1,100.0
+Palbociclib,2022,9,2.98,2982.0
+Palbociclib,2022,10,0.13,131.0
+Palbociclib,2022,11,0.95,954.0
+Palbociclib,2022,12,2.82,2817.0
+Palbociclib,2023,1,3.43,3435.0
+Palbociclib,2023,2,0.1,100.0
+Palbociclib,2023,3,3.21,3209.0
+Palbociclib,2023,4,2.34,2337.0
+Palbociclib,2023,5,0.15,147.0
+Palbociclib,2023,6,2.45,2450.0
+Palbociclib,2023,7,1.55,1552.0
+Palbociclib,2023,8,1.43,1434.0
+Palbociclib,2023,9,3.23,3229.0
+Palbociclib,2023,10,3.09,3090.0
+Palbociclib,2023,11,2.91,2915.0
+Palbociclib,2023,12,2.16,2155.0
+Palbociclib,2024,1,1.12,1122.0
+Palbociclib,2024,2,4.71,4711.0
+Palbociclib,2024,3,3.93,3933.0
+Palbociclib,2024,4,2.45,2449.0
+Palbociclib,2024,5,2.35,2353.0
+Palbociclib,2024,6,0.1,100.0
+Palbociclib,2024,7,1.56,1565.0
+Palbociclib,2024,8,2.34,2336.0
+Palbociclib,2024,9,5.14,5142.0
+Palbociclib,2024,10,1.43,1432.0
+Palbociclib,2024,11,3.16,3163.0
+Pembrolizumab,2022,1,10.25,10253.0
+Pembrolizumab,2022,1,9.61,9607.0
+Pembrolizumab,2022,3,11.52,11518.0
+Pembrolizumab,2022,4,13.37,13369.0
+Pembrolizumab,2022,5,10.55,10547.0
+Pembrolizumab,2022,5,9.62,9620.0
+Pembrolizumab,2022,6,13.1,13098.0
+Pembrolizumab,2022,7,9.9,9897.0
+Pembrolizumab,2022,8,16.54,16536.0
+Pembrolizumab,2022,9,9.52,9521.0
+Pembrolizumab,2022,10,10.23,10229.0
+Pembrolizumab,2022,11,10.46,10459.0
+Pembrolizumab,2022,12,14.84,14844.0
+Pembrolizumab,2023,1,14.52,14519.0
+Pembrolizumab,2023,2,15.52,15518.0
+Pembrolizumab,2023,3,18.63,18626.0
+Pembrolizumab,2023,4,10.26,10256.0
+Pembrolizumab,2023,5,15.49,15494.0
+Pembrolizumab,2023,6,13.9,13900.0
+Pembrolizumab,2023,7,12.08,12082.0
+Pembrolizumab,2023,8,14.05,14048.0
+Pembrolizumab,2023,9,12.9,12903.0
+Pembrolizumab,2023,10,16.07,16066.0
+Pembrolizumab,2023,11,17.42,17416.0
+Pembrolizumab,2023,12,19.87,19872.0
+Pembrolizumab,2024,1,14.47,14470.0
+Pembrolizumab,2024,2,16.14,16138.0
+Pembrolizumab,2024,3,15.73,15735.0
+Pembrolizumab,2024,4,18.02,18021.0
+Pembrolizumab,2024,5,14.81,14814.0
+Pembrolizumab,2024,6,18.07,18071.0
+Pembrolizumab,2024,7,12.22,12219.0
+Pembrolizumab,2024,8,18.44,18440.0
+Pembrolizumab,2024,9,24.8,24801.0
+Pembrolizumab,2024,10,15.93,15925.0
+Pembrolizumab,2024,11,19.25,19252.0
+Pertuzumab,2022,1,4.66,4657.0
+Pertuzumab,2022,1,0.92,921.0
+Pertuzumab,2022,3,2.84,2838.0
+Pertuzumab,2022,4,1.61,1608.0
+Pertuzumab,2022,5,2.04,2037.0
+Pertuzumab,2022,5,3.68,3682.0
+Pertuzumab,2022,6,0.55,548.0
+Pertuzumab,2022,7,2.24,2238.0
+Pertuzumab,2022,8,0.65,651.0
+Pertuzumab,2022,9,3.83,3835.0
+Pertuzumab,2022,10,2.27,2273.0
+Pertuzumab,2022,11,2.85,2846.0
+Pertuzumab,2022,12,2.24,2238.0
+Pertuzumab,2023,1,0.39,388.0
+Pertuzumab,2023,2,1.71,1706.0
+Pertuzumab,2023,3,2.99,2994.0
+Pertuzumab,2023,4,3.29,3295.0
+Pertuzumab,2023,5,1.54,1545.0
+Pertuzumab,2023,6,4.49,4486.0
+Pertuzumab,2023,7,3.88,3877.0
+Pertuzumab,2023,8,4.45,4455.0
+Pertuzumab,2023,9,1.31,1311.0
+Pertuzumab,2023,10,1.52,1518.0
+Pertuzumab,2023,11,3.99,3995.0
+Pertuzumab,2023,12,2.02,2025.0
+Pertuzumab,2024,1,0.1,100.0
+Pertuzumab,2024,2,3.86,3858.0
+Pertuzumab,2024,3,4.86,4855.0
+Pertuzumab,2024,4,6.47,6468.0
+Pertuzumab,2024,5,4.88,4881.0
+Pertuzumab,2024,6,4.14,4136.0
+Pertuzumab,2024,7,5.68,5680.0
+Pertuzumab,2024,8,0.1,100.0
+Pertuzumab,2024,9,9.39,9389.0
+Pertuzumab,2024,10,5.56,5559.0
+Pertuzumab,2024,11,5.61,5612.0
+Pertuzumab/trastuzumab,2022,1,6.56,6560.0
+Pertuzumab/trastuzumab,2022,1,2.36,2361.0
+Pertuzumab/trastuzumab,2022,3,3.09,3093.0
+Pertuzumab/trastuzumab,2022,4,3.07,3075.0
+Pertuzumab/trastuzumab,2022,5,0.1,100.0
+Pertuzumab/trastuzumab,2022,5,3.15,3149.0
+Pertuzumab/trastuzumab,2022,6,0.1,100.0
+Pertuzumab/trastuzumab,2022,7,0.1,100.0
+Pertuzumab/trastuzumab,2022,8,1.05,1046.0
+Pertuzumab/trastuzumab,2022,9,0.1,100.0
+Pertuzumab/trastuzumab,2022,10,0.83,829.0
+Pertuzumab/trastuzumab,2022,11,4.92,4916.0
+Pertuzumab/trastuzumab,2022,12,0.1,100.0
+Pertuzumab/trastuzumab,2023,1,4.9,4902.0
+Pertuzumab/trastuzumab,2023,2,0.1,100.0
+Pertuzumab/trastuzumab,2023,3,0.1,100.0
+Pertuzumab/trastuzumab,2023,4,0.1,100.0
+Pertuzumab/trastuzumab,2023,5,4.27,4266.0
+Pertuzumab/trastuzumab,2023,6,5.36,5358.0
+Pertuzumab/trastuzumab,2023,7,3.73,3734.0
+Pertuzumab/trastuzumab,2023,8,5.66,5660.0
+Pertuzumab/trastuzumab,2023,9,1.76,1765.0
+Pertuzumab/trastuzumab,2023,10,0.55,548.0
+Pertuzumab/trastuzumab,2023,11,6.32,6320.0
+Pertuzumab/trastuzumab,2023,12,3.34,3343.0
+Pertuzumab/trastuzumab,2024,1,7.79,7790.0
+Pertuzumab/trastuzumab,2024,2,4.06,4055.0
+Pertuzumab/trastuzumab,2024,3,7.74,7743.0
+Pertuzumab/trastuzumab,2024,4,5.82,5816.0
+Pertuzumab/trastuzumab,2024,5,4.59,4589.0
+Pertuzumab/trastuzumab,2024,6,8.35,8348.0
+Pertuzumab/trastuzumab,2024,7,10.33,10332.0
+Pertuzumab/trastuzumab,2024,8,10.81,10808.0
+Pertuzumab/trastuzumab,2024,9,8.44,8443.0
+Pertuzumab/trastuzumab,2024,10,8.31,8305.0
+Pertuzumab/trastuzumab,2024,11,14.76,14765.0
+Pomalidomide,2022,1,0.1,100.0
+Pomalidomide,2022,1,1.81,1810.0
+Pomalidomide,2022,3,6.68,6682.0
+Pomalidomide,2022,4,5.33,5334.0
+Pomalidomide,2022,5,0.45,448.0
+Pomalidomide,2022,5,3.52,3524.0
+Pomalidomide,2022,6,1.26,1262.0
+Pomalidomide,2022,7,0.47,475.0
+Pomalidomide,2022,8,1.58,1579.0
+Pomalidomide,2022,9,2.48,2484.0
+Pomalidomide,2022,10,0.8,800.0
+Pomalidomide,2022,11,2.21,2210.0
+Pomalidomide,2022,12,2.52,2524.0
+Pomalidomide,2023,1,3.44,3445.0
+Pomalidomide,2023,2,2.65,2655.0
+Pomalidomide,2023,3,3.38,3381.0
+Pomalidomide,2023,4,0.1,100.0
+Pomalidomide,2023,5,0.1,100.0
+Pomalidomide,2023,6,0.28,280.0
+Pomalidomide,2023,7,1.79,1792.0
+Pomalidomide,2023,8,0.9,904.0
+Pomalidomide,2023,9,1.16,1164.0
+Pomalidomide,2023,10,1.3,1302.0
+Pomalidomide,2023,11,1.0,998.0
+Pomalidomide,2023,12,0.1,100.0
+Pomalidomide,2024,1,4.59,4586.0
+Pomalidomide,2024,2,2.78,2776.0
+Pomalidomide,2024,3,3.94,3936.0
+Pomalidomide,2024,4,2.57,2574.0
+Pomalidomide,2024,5,1.38,1376.0
+Pomalidomide,2024,6,1.61,1615.0
+Pomalidomide,2024,7,0.1,100.0
+Pomalidomide,2024,8,0.1,100.0
+Pomalidomide,2024,9,1.14,1135.0
+Pomalidomide,2024,10,2.51,2513.0
+Pomalidomide,2024,11,0.1,100.0
+Ravulizumab,2022,1,2.08,2085.0
+Ravulizumab,2022,1,1.58,1585.0
+Ravulizumab,2022,3,0.1,100.0
+Ravulizumab,2022,4,2.51,2515.0
+Ravulizumab,2022,5,9.45,9455.0
+Ravulizumab,2022,5,0.1,100.0
+Ravulizumab,2022,6,0.87,867.0
+Ravulizumab,2022,7,4.7,4705.0
+Ravulizumab,2022,8,4.32,4318.0
+Ravulizumab,2022,9,5.56,5561.0
+Ravulizumab,2022,10,4.29,4291.0
+Ravulizumab,2022,11,3.33,3333.0
+Ravulizumab,2022,12,1.66,1664.0
+Ravulizumab,2023,1,3.7,3703.0
+Ravulizumab,2023,2,0.5,498.0
+Ravulizumab,2023,3,2.04,2040.0
+Ravulizumab,2023,4,2.7,2701.0
+Ravulizumab,2023,5,0.1,100.0
+Ravulizumab,2023,6,3.9,3902.0
+Ravulizumab,2023,7,3.48,3476.0
+Ravulizumab,2023,8,5.28,5276.0
+Ravulizumab,2023,9,6.03,6029.0
+Ravulizumab,2023,10,2.9,2903.0
+Ravulizumab,2023,11,8.66,8657.0
+Ravulizumab,2023,12,4.08,4084.0
+Ravulizumab,2024,1,3.47,3471.0
+Ravulizumab,2024,2,7.14,7145.0
+Ravulizumab,2024,3,1.87,1870.0
+Ravulizumab,2024,4,8.06,8059.0
+Ravulizumab,2024,5,8.32,8321.0
+Ravulizumab,2024,6,9.46,9457.0
+Ravulizumab,2024,7,8.64,8643.0
+Ravulizumab,2024,8,12.57,12570.0
+Ravulizumab,2024,9,8.98,8979.0
+Ravulizumab,2024,10,10.77,10766.0
+Ravulizumab,2024,11,12.14,12145.0
+Ribociclib,2022,1,2.71,2708.0
+Ribociclib,2022,1,1.76,1759.0
+Ribociclib,2022,3,3.23,3234.0
+Ribociclib,2022,4,5.99,5992.0
+Ribociclib,2022,5,4.83,4829.0
+Ribociclib,2022,5,2.37,2375.0
+Ribociclib,2022,6,0.1,100.0
+Ribociclib,2022,7,5.35,5351.0
+Ribociclib,2022,8,5.09,5094.0
+Ribociclib,2022,9,3.35,3348.0
+Ribociclib,2022,10,1.66,1659.0
+Ribociclib,2022,11,2.81,2815.0
+Ribociclib,2022,12,1.1,1098.0
+Ribociclib,2023,1,4.01,4006.0
+Ribociclib,2023,2,4.43,4425.0
+Ribociclib,2023,3,4.56,4556.0
+Ribociclib,2023,4,1.58,1580.0
+Ribociclib,2023,5,4.3,4299.0
+Ribociclib,2023,6,5.62,5619.0
+Ribociclib,2023,7,5.32,5322.0
+Ribociclib,2023,8,6.06,6061.0
+Ribociclib,2023,9,0.99,990.0
+Ribociclib,2023,10,3.04,3041.0
+Ribociclib,2023,11,4.82,4819.0
+Ribociclib,2023,12,1.74,1739.0
+Ribociclib,2024,1,6.15,6150.0
+Ribociclib,2024,2,1.38,1383.0
+Ribociclib,2024,3,4.15,4152.0
+Ribociclib,2024,4,1.86,1863.0
+Ribociclib,2024,5,8.77,8772.0
+Ribociclib,2024,6,5.13,5135.0
+Ribociclib,2024,7,3.64,3635.0
+Ribociclib,2024,8,2.9,2899.0
+Ribociclib,2024,9,3.95,3946.0
+Ribociclib,2024,10,2.65,2646.0
+Ribociclib,2024,11,3.05,3046.0
+Risankizumab,2022,1,3.02,3025.0
+Risankizumab,2022,1,1.91,1908.0
+Risankizumab,2022,3,0.46,464.0
+Risankizumab,2022,4,1.68,1676.0
+Risankizumab,2022,5,0.1,100.0
+Risankizumab,2022,5,1.04,1043.0
+Risankizumab,2022,6,0.94,936.0
+Risankizumab,2022,7,2.09,2089.0
+Risankizumab,2022,8,4.58,4581.0
+Risankizumab,2022,9,4.61,4608.0
+Risankizumab,2022,10,3.35,3352.0
+Risankizumab,2022,11,3.22,3222.0
+Risankizumab,2022,12,5.44,5443.0
+Risankizumab,2023,1,0.34,344.0
+Risankizumab,2023,2,5.01,5013.0
+Risankizumab,2023,3,1.82,1822.0
+Risankizumab,2023,4,3.71,3707.0
+Risankizumab,2023,5,4.83,4826.0
+Risankizumab,2023,6,6.72,6725.0
+Risankizumab,2023,7,7.88,7875.0
+Risankizumab,2023,8,4.24,4238.0
+Risankizumab,2023,9,3.53,3527.0
+Risankizumab,2023,10,3.65,3653.0
+Risankizumab,2023,11,2.65,2646.0
+Risankizumab,2023,12,6.86,6862.0
+Risankizumab,2024,1,6.04,6041.0
+Risankizumab,2024,2,9.7,9703.0
+Risankizumab,2024,3,8.45,8453.0
+Risankizumab,2024,4,6.3,6299.0
+Risankizumab,2024,5,11.34,11341.0
+Risankizumab,2024,6,6.02,6016.0
+Risankizumab,2024,7,8.53,8535.0
+Risankizumab,2024,8,13.09,13091.0
+Risankizumab,2024,9,10.29,10292.0
+Risankizumab,2024,10,13.04,13036.0
+Risankizumab,2024,11,10.93,10931.0
+Ruxolitinib,2022,1,2.47,2468.0
+Ruxolitinib,2022,1,1.55,1553.0
+Ruxolitinib,2022,3,4.46,4458.0
+Ruxolitinib,2022,4,0.1,100.0
+Ruxolitinib,2022,5,3.88,3879.0
+Ruxolitinib,2022,5,0.1,100.0
+Ruxolitinib,2022,6,2.94,2942.0
+Ruxolitinib,2022,7,3.05,3049.0
+Ruxolitinib,2022,8,1.43,1428.0
+Ruxolitinib,2022,9,3.21,3215.0
+Ruxolitinib,2022,10,0.45,448.0
+Ruxolitinib,2022,11,0.1,100.0
+Ruxolitinib,2022,12,4.68,4682.0
+Ruxolitinib,2023,1,3.93,3934.0
+Ruxolitinib,2023,2,2.45,2451.0
+Ruxolitinib,2023,3,2.93,2932.0
+Ruxolitinib,2023,4,4.98,4981.0
+Ruxolitinib,2023,5,5.37,5371.0
+Ruxolitinib,2023,6,4.37,4370.0
+Ruxolitinib,2023,7,2.73,2730.0
+Ruxolitinib,2023,8,0.1,100.0
+Ruxolitinib,2023,9,4.21,4214.0
+Ruxolitinib,2023,10,0.58,581.0
+Ruxolitinib,2023,11,2.87,2866.0
+Ruxolitinib,2023,12,4.68,4679.0
+Ruxolitinib,2024,1,3.1,3104.0
+Ruxolitinib,2024,2,3.14,3137.0
+Ruxolitinib,2024,3,2.2,2203.0
+Ruxolitinib,2024,4,3.74,3740.0
+Ruxolitinib,2024,5,7.13,7128.0
+Ruxolitinib,2024,6,4.72,4719.0
+Ruxolitinib,2024,7,1.93,1931.0
+Ruxolitinib,2024,8,1.68,1677.0
+Ruxolitinib,2024,9,6.03,6031.0
+Ruxolitinib,2024,10,3.07,3066.0
+Ruxolitinib,2024,11,3.43,3430.0
+Secukinumab,2022,1,3.05,3048.0
+Secukinumab,2022,1,2.32,2325.0
+Secukinumab,2022,3,1.04,1037.0
+Secukinumab,2022,4,1.88,1878.0
+Secukinumab,2022,5,1.61,1607.0
+Secukinumab,2022,5,0.1,100.0
+Secukinumab,2022,6,2.81,2806.0
+Secukinumab,2022,7,5.53,5533.0
+Secukinumab,2022,8,0.1,100.0
+Secukinumab,2022,9,6.27,6274.0
+Secukinumab,2022,10,1.73,1727.0
+Secukinumab,2022,11,2.36,2361.0
+Secukinumab,2022,12,3.41,3407.0
+Secukinumab,2023,1,1.49,1490.0
+Secukinumab,2023,2,0.65,650.0
+Secukinumab,2023,3,1.3,1303.0
+Secukinumab,2023,4,2.05,2049.0
+Secukinumab,2023,5,2.81,2809.0
+Secukinumab,2023,6,5.26,5264.0
+Secukinumab,2023,7,2.5,2497.0
+Secukinumab,2023,8,4.53,4529.0
+Secukinumab,2023,9,3.91,3907.0
+Secukinumab,2023,10,0.1,100.0
+Secukinumab,2023,11,3.98,3982.0
+Secukinumab,2023,12,1.23,1226.0
+Secukinumab,2024,1,4.04,4039.0
+Secukinumab,2024,2,0.1,100.0
+Secukinumab,2024,3,4.23,4231.0
+Secukinumab,2024,4,3.57,3565.0
+Secukinumab,2024,5,3.48,3476.0
+Secukinumab,2024,6,4.52,4523.0
+Secukinumab,2024,7,4.93,4925.0
+Secukinumab,2024,8,3.14,3138.0
+Secukinumab,2024,9,6.95,6954.0
+Secukinumab,2024,10,5.38,5379.0
+Secukinumab,2024,11,4.93,4928.0
+Trastuzumab deruxtecan,2022,1,3.41,3410.0
+Trastuzumab deruxtecan,2022,1,7.22,7224.0
+Trastuzumab deruxtecan,2022,3,4.11,4110.0
+Trastuzumab deruxtecan,2022,4,3.75,3755.0
+Trastuzumab deruxtecan,2022,5,2.54,2539.0
+Trastuzumab deruxtecan,2022,5,5.12,5121.0
+Trastuzumab deruxtecan,2022,6,6.46,6463.0
+Trastuzumab deruxtecan,2022,7,5.69,5691.0
+Trastuzumab deruxtecan,2022,8,0.92,923.0
+Trastuzumab deruxtecan,2022,9,6.58,6583.0
+Trastuzumab deruxtecan,2022,10,7.55,7554.0
+Trastuzumab deruxtecan,2022,11,3.84,3844.0
+Trastuzumab deruxtecan,2022,12,5.17,5169.0
+Trastuzumab deruxtecan,2023,1,5.67,5668.0
+Trastuzumab deruxtecan,2023,2,5.11,5114.0
+Trastuzumab deruxtecan,2023,3,6.05,6046.0
+Trastuzumab deruxtecan,2023,4,10.24,10240.0
+Trastuzumab deruxtecan,2023,5,7.06,7060.0
+Trastuzumab deruxtecan,2023,6,9.04,9039.0
+Trastuzumab deruxtecan,2023,7,11.96,11964.0
+Trastuzumab deruxtecan,2023,8,12.24,12235.0
+Trastuzumab deruxtecan,2023,9,10.07,10065.0
+Trastuzumab deruxtecan,2023,10,13.03,13030.0
+Trastuzumab deruxtecan,2023,11,15.95,15946.0
+Trastuzumab deruxtecan,2023,12,19.26,19262.0
+Trastuzumab deruxtecan,2024,1,13.93,13927.0
+Trastuzumab deruxtecan,2024,2,15.13,15131.0
+Trastuzumab deruxtecan,2024,3,20.52,20519.0
+Trastuzumab deruxtecan,2024,4,22.91,22913.0
+Trastuzumab deruxtecan,2024,5,17.36,17364.0
+Trastuzumab deruxtecan,2024,6,19.89,19886.0
+Trastuzumab deruxtecan,2024,7,26.98,26979.0
+Trastuzumab deruxtecan,2024,8,22.34,22343.0
+Trastuzumab deruxtecan,2024,9,21.34,21336.0
+Trastuzumab deruxtecan,2024,10,27.27,27272.0
+Trastuzumab deruxtecan,2024,11,28.17,28173.0
+Trastuzumab emtansine,2022,1,0.6,600.0
+Trastuzumab emtansine,2022,1,0.1,100.0
+Trastuzumab emtansine,2022,3,2.36,2361.0
+Trastuzumab emtansine,2022,4,0.1,100.0
+Trastuzumab emtansine,2022,5,0.1,100.0
+Trastuzumab emtansine,2022,5,4.68,4681.0
+Trastuzumab emtansine,2022,6,0.1,100.0
+Trastuzumab emtansine,2022,7,4.38,4379.0
+Trastuzumab emtansine,2022,8,2.8,2800.0
+Trastuzumab emtansine,2022,9,3.66,3657.0
+Trastuzumab emtansine,2022,10,0.1,100.0
+Trastuzumab emtansine,2022,11,3.71,3713.0
+Trastuzumab emtansine,2022,12,0.1,100.0
+Trastuzumab emtansine,2023,1,2.42,2425.0
+Trastuzumab emtansine,2023,2,0.1,100.0
+Trastuzumab emtansine,2023,3,4.02,4018.0
+Trastuzumab emtansine,2023,4,0.1,100.0
+Trastuzumab emtansine,2023,5,2.29,2286.0
+Trastuzumab emtansine,2023,6,2.21,2205.0
+Trastuzumab emtansine,2023,7,0.1,100.0
+Trastuzumab emtansine,2023,8,0.42,425.0
+Trastuzumab emtansine,2023,9,2.84,2844.0
+Trastuzumab emtansine,2023,10,1.62,1621.0
+Trastuzumab emtansine,2023,11,5.42,5417.0
+Trastuzumab emtansine,2023,12,0.1,100.0
+Trastuzumab emtansine,2024,1,0.63,631.0
+Trastuzumab emtansine,2024,2,0.1,100.0
+Trastuzumab emtansine,2024,3,3.06,3059.0
+Trastuzumab emtansine,2024,4,2.96,2960.0
+Trastuzumab emtansine,2024,5,0.1,100.0
+Trastuzumab emtansine,2024,6,0.1,100.0
+Trastuzumab emtansine,2024,7,1.52,1521.0
+Trastuzumab emtansine,2024,8,2.8,2798.0
+Trastuzumab emtansine,2024,9,0.97,972.0
+Trastuzumab emtansine,2024,10,0.92,918.0
+Trastuzumab emtansine,2024,11,2.2,2197.0
+Triptorelina,2022,1,0.1,100.0
+Triptorelina,2022,1,1.92,1924.0
+Triptorelina,2022,3,3.53,3532.0
+Triptorelina,2022,4,4.17,4173.0
+Triptorelina,2022,5,0.1,100.0
+Triptorelina,2022,5,0.1,100.0
+Triptorelina,2022,6,2.09,2095.0
+Triptorelina,2022,7,1.61,1608.0
+Triptorelina,2022,8,0.1,100.0
+Triptorelina,2022,9,2.58,2585.0
+Triptorelina,2022,10,0.91,908.0
+Triptorelina,2022,11,2.35,2347.0
+Triptorelina,2022,12,4.39,4394.0
+Triptorelina,2023,1,1.41,1412.0
+Triptorelina,2023,2,0.1,100.0
+Triptorelina,2023,3,4.31,4309.0
+Triptorelina,2023,4,0.1,100.0
+Triptorelina,2023,5,1.96,1961.0
+Triptorelina,2023,6,0.82,820.0
+Triptorelina,2023,7,3.41,3410.0
+Triptorelina,2023,8,4.42,4415.0
+Triptorelina,2023,9,1.08,1075.0
+Triptorelina,2023,10,2.69,2686.0
+Triptorelina,2023,11,0.1,100.0
+Triptorelina,2023,12,1.3,1302.0
+Triptorelina,2024,1,0.1,100.0
+Triptorelina,2024,2,3.14,3140.0
+Triptorelina,2024,3,2.02,2016.0
+Triptorelina,2024,4,1.04,1035.0
+Triptorelina,2024,5,0.1,100.0
+Triptorelina,2024,6,0.1,100.0
+Triptorelina,2024,7,0.1,100.0
+Triptorelina,2024,8,2.28,2278.0
+Triptorelina,2024,9,0.71,714.0
+Triptorelina,2024,10,3.6,3598.0
+Triptorelina,2024,11,0.1,100.0
+Ustekinumab,2022,1,4.51,4510.0
+Ustekinumab,2022,1,4.7,4699.0
+Ustekinumab,2022,3,2.28,2283.0
+Ustekinumab,2022,4,1.27,1272.0
+Ustekinumab,2022,5,5.25,5251.0
+Ustekinumab,2022,5,2.05,2052.0
+Ustekinumab,2022,6,4.63,4629.0
+Ustekinumab,2022,7,1.39,1393.0
+Ustekinumab,2022,8,3.11,3114.0
+Ustekinumab,2022,9,3.22,3219.0
+Ustekinumab,2022,10,3.79,3790.0
+Ustekinumab,2022,11,2.97,2971.0
+Ustekinumab,2022,12,2.29,2285.0
+Ustekinumab,2023,1,2.13,2126.0
+Ustekinumab,2023,2,4.05,4052.0
+Ustekinumab,2023,3,4.88,4877.0
+Ustekinumab,2023,4,5.87,5865.0
+Ustekinumab,2023,5,4.91,4905.0
+Ustekinumab,2023,6,2.56,2555.0
+Ustekinumab,2023,7,3.14,3140.0
+Ustekinumab,2023,8,2.51,2514.0
+Ustekinumab,2023,9,2.93,2934.0
+Ustekinumab,2023,10,2.21,2214.0
+Ustekinumab,2023,11,2.98,2979.0
+Ustekinumab,2023,12,6.28,6283.0
+Ustekinumab,2024,1,6.7,6699.0
+Ustekinumab,2024,2,6.98,6978.0
+Ustekinumab,2024,3,7.74,7741.0
+Ustekinumab,2024,4,6.9,6903.0
+Ustekinumab,2024,5,3.11,3112.0
+Ustekinumab,2024,6,7.45,7452.0
+Ustekinumab,2024,7,2.85,2848.0
+Ustekinumab,2024,8,5.36,5359.0
+Ustekinumab,2024,9,6.52,6522.0
+Ustekinumab,2024,10,6.5,6503.0
+Ustekinumab,2024,11,5.42,5415.0
+Vedolizumab,2022,1,1.92,1916.0
+Vedolizumab,2022,1,3.57,3574.0
+Vedolizumab,2022,3,1.19,1192.0
+Vedolizumab,2022,4,2.44,2439.0
+Vedolizumab,2022,5,0.21,206.0
+Vedolizumab,2022,5,2.4,2397.0
+Vedolizumab,2022,6,0.74,744.0
+Vedolizumab,2022,7,4.23,4229.0
+Vedolizumab,2022,8,1.51,1507.0
+Vedolizumab,2022,9,0.83,834.0
+Vedolizumab,2022,10,3.23,3227.0
+Vedolizumab,2022,11,0.1,100.0
+Vedolizumab,2022,12,1.58,1576.0
+Vedolizumab,2023,1,1.81,1805.0
+Vedolizumab,2023,2,1.0,998.0
+Vedolizumab,2023,3,0.59,588.0
+Vedolizumab,2023,4,5.78,5781.0
+Vedolizumab,2023,5,1.27,1269.0
+Vedolizumab,2023,6,0.78,778.0
+Vedolizumab,2023,7,2.71,2707.0
+Vedolizumab,2023,8,0.1,100.0
+Vedolizumab,2023,9,0.42,417.0
+Vedolizumab,2023,10,1.22,1224.0
+Vedolizumab,2023,11,0.92,924.0
+Vedolizumab,2023,12,3.3,3301.0
+Vedolizumab,2024,1,0.1,100.0
+Vedolizumab,2024,2,0.1,100.0
+Vedolizumab,2024,3,4.56,4560.0
+Vedolizumab,2024,4,1.46,1462.0
+Vedolizumab,2024,5,3.24,3235.0
+Vedolizumab,2024,6,0.71,712.0
+Vedolizumab,2024,7,3.95,3950.0
+Vedolizumab,2024,8,4.81,4806.0
+Vedolizumab,2024,9,5.55,5550.0
+Vedolizumab,2024,10,0.1,100.0
+Vedolizumab,2024,11,0.1,100.0
+Venetoclax,2022,1,0.1,100.0
+Venetoclax,2022,1,0.26,262.0
+Venetoclax,2022,3,0.1,100.0
+Venetoclax,2022,4,0.1,100.0
+Venetoclax,2022,5,0.65,646.0
+Venetoclax,2022,5,0.81,807.0
+Venetoclax,2022,6,2.95,2945.0
+Venetoclax,2022,7,0.1,100.0
+Venetoclax,2022,8,0.1,100.0
+Venetoclax,2022,9,4.52,4520.0
+Venetoclax,2022,10,0.1,100.0
+Venetoclax,2022,11,0.1,100.0
+Venetoclax,2022,12,0.66,658.0
+Venetoclax,2023,1,1.95,1954.0
+Venetoclax,2023,2,2.34,2336.0
+Venetoclax,2023,3,0.99,988.0
+Venetoclax,2023,4,0.1,100.0
+Venetoclax,2023,5,6.33,6333.0
+Venetoclax,2023,6,3.59,3586.0
+Venetoclax,2023,7,1.99,1988.0
+Venetoclax,2023,8,0.99,985.0
+Venetoclax,2023,9,0.26,257.0
+Venetoclax,2023,10,4.33,4334.0
+Venetoclax,2023,11,1.01,1007.0
+Venetoclax,2023,12,0.73,726.0
+Venetoclax,2024,1,4.41,4415.0
+Venetoclax,2024,2,1.46,1458.0
+Venetoclax,2024,3,1.21,1209.0
+Venetoclax,2024,4,3.47,3471.0
+Venetoclax,2024,5,0.54,542.0
+Venetoclax,2024,6,1.63,1629.0
+Venetoclax,2024,7,1.99,1994.0
+Venetoclax,2024,8,5.0,4997.0
+Venetoclax,2024,9,2.42,2422.0
+Venetoclax,2024,10,4.07,4070.0
+Venetoclax,2024,11,0.1,100.0
